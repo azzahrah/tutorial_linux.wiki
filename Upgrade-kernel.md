@@ -69,12 +69,12 @@ Change current directory to /tmp
 cd /tmp
 Download kernel
 Latest mainline from 5.16.х branch
-
+```
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.16-rc2/amd64/linux-headers-5.16.0-051600rc2_5.16.0-051600rc2.202111212230_all.deb
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.16-rc2/amd64/linux-headers-5.16.0-051600rc2-generic_5.16.0-051600rc2.202111212230_amd64.deb
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.16-rc2/amd64/linux-image-unsigned-5.16.0-051600rc2-generic_5.16.0-051600rc2.202111212230_amd64.deb
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.16-rc2/amd64/linux-modules-5.16.0-051600rc2-generic_5.16.0-051600rc2.202111212230_amd64.deb
-								
+```								
 or latest stable from 5.15.х branch
 ```
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.15.4/amd64/linux-headers-5.15.4-051504_5.15.4-051504.202111211331_all.deb
