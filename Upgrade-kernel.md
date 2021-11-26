@@ -76,31 +76,46 @@ wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.16-rc2/amd64/linux-ima
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.16-rc2/amd64/linux-modules-5.16.0-051600rc2-generic_5.16.0-051600rc2.202111212230_amd64.deb
 								
 or latest stable from 5.15.х branch
-
+```
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.15.4/amd64/linux-headers-5.15.4-051504_5.15.4-051504.202111211331_all.deb
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.15.4/amd64/linux-headers-5.15.4-051504-generic_5.15.4-051504.202111211331_amd64.deb
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.15.4/amd64/linux-image-unsigned-5.15.4-051504-generic_5.15.4-051504.202111211331_amd64.deb
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.15.4/amd64/linux-modules-5.15.4-051504-generic_5.15.4-051504.202111211331_amd64.deb
-								
+```								
 or previous from 5.14.х branch
-
+```
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.14.21/amd64/linux-headers-5.14.21-051421_5.14.21-051421.202111210831_all.deb
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.14.21/amd64/linux-headers-5.14.21-051421-generic_5.14.21-051421.202111210831_amd64.deb
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.14.21/amd64/linux-image-unsigned-5.14.21-051421-generic_5.14.21-051421.202111210831_amd64.deb
 wget -c https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.14.21/amd64/linux-modules-5.14.21-051421-generic_5.14.21-051421.202111210831_amd64.deb
+```
 								
 Install new kernel
+```
 sudo dpkg -i *.deb
+```
 Reboot the system
+```
 sudo shutdown -r now
+```
  Finishing up
 Update packages list
+```
 sudo apt-get update
+```
 Upgrade packages
+```
 sudo apt-get upgrade
+```
 Reboot the system if needed
+```
 sudo shutdown -r now
+```
 Check the OS distro
+```
 lsb_release -a
+```
 Check kernel version
+```
 uname -r
+```
