@@ -1,4 +1,5 @@
-[Source](https://sypalo.com/how-to-upgrade-ubuntu)
+[Sumber Artikel](https://sypalo.com/how-to-upgrade-ubuntu)
+
 How to upgrade Ubuntu to 21.10 and kernel to 5.15
  22 November 2021
 
