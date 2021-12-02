@@ -1,0 +1,1 @@
+[Sumber Artikel](https://www.digitalocean.com/community/tutorials/how-to-configure-dns-round-robin-load-balancing-for-high-availability)
